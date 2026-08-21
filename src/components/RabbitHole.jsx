@@ -11,6 +11,10 @@ export default function RabbitHole() {
       <p className="spotify-line">
         <ExternalLink href={profile.links.spotify}>{rabbitHole.spotifyLabel}</ExternalLink>
       </p>
+      <p className="photos-line">{rabbitHole.photos}</p>
+      <p className="roll-line">
+        <ExternalLink href={profile.links.pinterest}>{rabbitHole.photosLabel}</ExternalLink>
+      </p>
     </section>
   );
 }

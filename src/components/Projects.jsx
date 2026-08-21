@@ -10,7 +10,9 @@ export default function Projects() {
           <li key={project.name} className="project">
             <h3 className="subhead project-name">{project.name}</h3>
             <p className="project-oneliner">{project.oneLiner}</p>
-            <p>{project.description}</p>
+            {project.description.map((text) => (
+              <p key={text}>{text}</p>
+            ))}
             <p className="project-tech">{project.tech.join(" · ")}</p>
             <p className="project-links">
               <ExternalLink href={project.github}>github</ExternalLink>

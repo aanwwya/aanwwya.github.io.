@@ -280,6 +280,14 @@ a:focus-visible {
   margin-top: 1.5rem;
 }
 
+.photos-line {
+  margin-top: 1.5rem;
+}
+
+.roll-line {
+  margin-top: 0.85rem;
+}
+
 /* Contact */
 
 .contact-line {
@@ -297,6 +305,15 @@ a:focus-visible {
 .contact-links a {
   display: inline-block;
   padding: 0.2rem 0;
+}
+
+.closer {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: 1.7rem;
+  line-height: 1.35;
+  margin: 2.4rem 0 0;
+  text-align: center;
 }
 
 @keyframes fade-in {

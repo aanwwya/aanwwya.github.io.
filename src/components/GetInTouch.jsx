@@ -17,6 +17,7 @@ export default function GetInTouch() {
         <ExternalLink href={links.linkedin}>LinkedIn</ExternalLink>
         <ExternalLink href={links.instagram}>Instagram</ExternalLink>
       </nav>
+      <p className="closer">{contact.closer}</p>
     </section>
   );
 }
