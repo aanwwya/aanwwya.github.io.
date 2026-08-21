@@ -1,0 +1,22 @@
+import { contact, profile } from "../data/site";
+import ExternalLink from "./ExternalLink";
+
+export default function GetInTouch() {
+  const emailAddress = profile.links.email.replace(/^mailto:/i, "");
+  const { links } = profile;
+
+  return (
+    <section className="section contact" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">{contact.heading}</h2>
+      <p className="contact-line">{contact.line}</p>
+      <p>{contact.body}</p>
+      <nav className="contact-links" aria-label="Contact links">
+        <a href={links.email}>{emailAddress}</a>
+        <ExternalLink href={links.twitter}>Twitter</ExternalLink>
+        <ExternalLink href={links.github}>GitHub</ExternalLink>
+        <ExternalLink href={links.linkedin}>LinkedIn</ExternalLink>
+        <ExternalLink href={links.instagram}>Instagram</ExternalLink>
+      </nav>
+    </section>
+  );
+}
