@@ -12,12 +12,12 @@ export const profile = {
     "At the moment, my goal is simple: to keep learning, build meaningful projects, and explore different fields to develop a strong and a versatile skillset.",
   ],
   links: {
-    github: "https://github.com/your-username",
-    linkedin: "https://linkedin.com/in/your-username",
+    github: "https://github.com/aanwwya",
+    linkedin: "https://www.linkedin.com/in/ananya-narayanan-47aa34323/",
     email: "mailto:ananya162005@gmail.com",
-    instagram: "https://instagram.com/your-username",
-    twitter: "https://x.com/your-username",
-    spotify: "https://open.spotify.com/user/your-username",
+    instagram: "https://www.instagram.com/aanuniiaa/",
+    twitter: "https://x.com/aanwwya",
+    spotify: "https://open.spotify.com/user/31fqq2nmo4ifbxqz42d6l5grhl7e",
   },
 };
 
@@ -35,7 +35,7 @@ export const projects = [
     description:
       "A Python CLI for sequence work. I wrote KMP and Aho-Corasick myself instead of using an existing matcher, then benchmarked them as the motif count increased.",
     tech: ["Python", "Algorithms", "KMP", "Aho-Corasick", "Bioinformatics"],
-    github: "https://github.com/your-username/bioinformatics-cli",
+    github: "https://github.com/aanwwya/bioinfo",
     demo: null,
   },
   {
@@ -45,7 +45,7 @@ export const projects = [
     description:
       "The project explores the basic machine learning workflow, from loading and preparing a real-world dataset to training a classification model, evaluating its performance, and making predictions.",
     tech: ["Python", "Machine Learning", "Classification", "scikit-learn"],
-    github: "https://github.com/your-username/breast-cancer-detection",
+    github: "https://github.com/aanwwya/breast-cancer-detection-ml",
     demo: null,
   },
 ];
