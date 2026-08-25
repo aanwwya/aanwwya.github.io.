@@ -84,11 +84,11 @@ function IconX() {
 }
 
 const items = [
-  { key: "github", label: "GitHub", Icon: IconGithub },
-  { key: "email", label: "Email", Icon: IconEmail },
-  { key: "linkedin", label: "LinkedIn", Icon: IconLinkedin },
-  { key: "instagram", label: "Instagram", Icon: IconInstagram },
-  { key: "twitter", label: "X", Icon: IconX },
+  { key: "github", label: "github", Icon: IconGithub },
+  { key: "email", label: "email", Icon: IconEmail },
+  { key: "linkedin", label: "linkedin", Icon: IconLinkedin },
+  { key: "instagram", label: "instagram", Icon: IconInstagram },
+  { key: "twitter", label: "x", Icon: IconX },
 ];
 
 export default function SocialIcons() {

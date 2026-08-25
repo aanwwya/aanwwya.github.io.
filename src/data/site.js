@@ -6,9 +6,9 @@
 
 export const profile = {
   title: "Projects, Code & Experiments",
-  tagline: "A medical student learning to code",
+  tagline: "a medical student learning to code",
   paragraphs: [
-    "i'm ananya, a physiotherapy student building websites & web applications, exploring software, machine learning and AI.",
+    "i'm ananya, a physiotherapy student building websites & web applications, exploring software, machine learning and ai.",
     "i didn't take the conventional route into tech, so i'm building my way in.",
     "at the moment, my goal is simple: to keep learning, build meaningful projects, and explore different fields to develop a strong and a versatile skillset.",
   ],
@@ -32,39 +32,56 @@ export const whyIBuild = {
 
 export const projects = [
   {
-    name: "Bioinformatics CLI",
-    oneLiner: "Parse FASTA files, analyze DNA sequences, and search for motifs.",
+    name: "bioinformatics cli",
+    oneLiner: "parse fasta files, analyze dna sequences, and search for motifs.",
     description: [
-      "A Python CLI for working with DNA sequences. I built the sequence search engine from scratch, implementing KMP and Aho Corasick rather than relying on existing pattern matching libraries.",
-      "I also benchmarked both approaches as the number of motifs increased, comparing how their performance changed as the search problem grew.",
+      "a python cli for working with dna sequences. i built the sequence search engine from scratch, implementing kmp and aho corasick rather than relying on existing pattern matching libraries.",
+      "i also benchmarked both approaches as the number of motifs increased, comparing how their performance changed as the search problem grew.",
     ],
-    tech: ["Python", "Algorithms", "KMP", "Aho Corasick", "Bioinformatics"],
+    tech: ["python", "algorithms", "kmp", "aho corasick", "bioinformatics"],
     github: "https://github.com/aanwwya/bioinfo",
     demo: null,
   },
   {
-    name: "Breast Cancer Detection",
-    oneLiner: "Classify tumors as malignant or benign using machine learning.",
+    name: "breast cancer detection",
+    oneLiner: "classify tumors as malignant or benign using machine learning.",
     description: [
-      "A classification project built around the Breast Cancer Wisconsin dataset. I worked through the full machine learning workflow, from preparing the dataset and selecting features to training, evaluating, and testing a classification model.",
-      "The project gave me a practical look at how a model behaves on real data, including evaluation metrics, predictions, and the gap between getting a model to run and understanding how well it actually performs.",
+      "a classification project built around the breast cancer wisconsin dataset. i worked through the full machine learning workflow, from preparing the dataset and selecting features to training, evaluating, and testing a classification model.",
+      "the project gave me a practical look at how a model behaves on real data, including evaluation metrics, predictions, and the gap between getting a model to run and understanding how well it actually performs.",
     ],
-    tech: ["Python", "Machine Learning", "Classification", "scikit learn"],
+    tech: ["python", "machine learning", "classification", "scikit learn"],
     github: "https://github.com/aanwwya/breast-cancer-detection-ml",
     demo: null,
   },
-  {
-    name: "Seb's",
-    oneLiner: "Type words. Create jazz.",
-    description: [
-      "A small browser experiment that turns typing into music. Every letter triggers a note, using Tone.js to turn ordinary keyboard input into a little improvised performance.",
-      "I built it to explore what happens when text becomes sound, working with browser audio, keyboard events, note mapping, and interactive feedback. It started as a deliberately simple idea and became a way to experiment with how playful a browser can be.",
-    ],
-    tech: ["HTML", "CSS", "JavaScript", "Tone.js", "Web Audio"],
-    github: "https://github.com/aanwwya/seb-s",
-    demo: "https://aanwwya.github.io/seb-s/",
-  },
 ];
+
+export const experiments = {
+  heading: "little experiments",
+  intro:
+    "this section is for smaller, more playful websites and experiments i've built outside my main backend projects.",
+  items: [
+    {
+      name: "rewind",
+      description:
+        "a digital mixtape for sending songs, messages, and memories, packaged as a little cassette or vinyl player.",
+      tech: ["javascript", "html", "css", "canvas", "github pages"],
+      website: "https://aanwwya.github.io/rewind-digital-cassette/",
+    },
+    {
+      name: "soundgraph",
+      description:
+        "a way of looking at music as a graph rather than a flat list, connecting genres, artists, albums, and the relationships between them.",
+      tech: ["react", "javascript", "react flow", "graph visualization", "vercel"],
+      website: "https://soundgraph-seven.vercel.app/",
+    },
+    {
+      name: "seb's",
+      description: "a tiny jazz experiment where you throw in some words and see what happens.",
+      tech: ["html", "css", "javascript", "web audio", "github pages"],
+      website: "https://aanwwya.github.io/seb-s/",
+    },
+  ],
+};
 
 export const aimingFor = {
   heading: "what i'm aiming for",
@@ -102,8 +119,8 @@ export const rabbitHole = {
 };
 
 export const contact = {
-  heading: "Get in touch with me",
-  line: "Let's build something meaningful.",
+  heading: "get in touch with me",
+  line: "let's build something meaningful.",
   body: "feel free to reach out for collaborations and project ideas, to ask questions, offer advice, find a running partner, share and discuss music, or just say a friendly hello!",
   closer: ". kinda chic to start before you're ready .",
 };

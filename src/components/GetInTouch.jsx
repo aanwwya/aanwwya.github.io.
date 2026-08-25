@@ -12,10 +12,10 @@ export default function GetInTouch() {
       <p>{contact.body}</p>
       <nav className="contact-links" aria-label="Contact links">
         <a href={links.email}>{emailAddress}</a>
-        <ExternalLink href={links.twitter}>Twitter</ExternalLink>
-        <ExternalLink href={links.github}>GitHub</ExternalLink>
-        <ExternalLink href={links.linkedin}>LinkedIn</ExternalLink>
-        <ExternalLink href={links.instagram}>Instagram</ExternalLink>
+        <ExternalLink href={links.twitter}>twitter</ExternalLink>
+        <ExternalLink href={links.github}>github</ExternalLink>
+        <ExternalLink href={links.linkedin}>linkedin</ExternalLink>
+        <ExternalLink href={links.instagram}>instagram</ExternalLink>
       </nav>
       <p className="closer">{contact.closer}</p>
     </section>
