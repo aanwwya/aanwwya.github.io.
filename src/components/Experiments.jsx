@@ -9,7 +9,12 @@ export default function Experiments() {
       aria-labelledby="experiments-heading"
     >
       <h2 id="experiments-heading">{experiments.heading}</h2>
-      <p className="experiments-intro">{experiments.intro}</p>
+      <p className="experiments-intro">
+        {experiments.intro}
+        <br />
+        <br />
+        {experiments.desktopNote}
+      </p>
       <ul className="project-list">
         {experiments.items.map((item) => (
           <li key={item.name} className="project">

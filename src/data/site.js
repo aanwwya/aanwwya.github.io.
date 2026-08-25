@@ -59,6 +59,7 @@ export const experiments = {
   heading: "little experiments",
   intro:
     "this section is for smaller, more playful websites and experiments i've built outside my main backend projects.",
+  desktopNote: "these are best experienced on a pc.",
   items: [
     {
       name: "rewind",
