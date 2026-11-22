@@ -62,13 +62,6 @@ export const experiments = {
   desktopNote: "these are best experienced on a pc.",
   items: [
     {
-      name: "rewind",
-      description:
-        "a digital mixtape for sending songs, messages, and memories, packaged as a little cassette or vinyl player.",
-      tech: ["javascript", "html", "css", "canvas", "github pages"],
-      website: "https://aanwwya.github.io/rewind-digital-cassette/",
-    },
-    {
       name: "soundgraph",
       description:
         "a way of looking at music as a graph rather than a flat list, connecting genres, artists, albums, and the relationships between them.",
