@@ -1,6 +1,10 @@
 import { projects } from "../data/site";
 import ExternalLink from "./ExternalLink";
 
+function descriptionLines(description) {
+  return Array.isArray(description) ? description : [description];
+}
+
 export default function Projects() {
   return (
     <section className="section section-projects" id="projects" aria-labelledby="projects-heading">
@@ -9,20 +13,16 @@ export default function Projects() {
         {projects.map((project) => (
           <li key={project.name} className="project">
             <h3 className="subhead project-name">{project.name}</h3>
-            <p className="project-oneliner">{project.oneLiner}</p>
-            {project.description.map((text) => (
+            {descriptionLines(project.description).map((text) => (
               <p key={text}>{text}</p>
             ))}
-            <p className="project-tech">{project.tech.join(" · ")}</p>
+            {project.note ? <p className="project-note">{project.note}</p> : null}
             <p className="project-links">
-              <ExternalLink href={project.github}>github</ExternalLink>
-              {project.demo ? (
-                <>
-                  <span className="sep" aria-hidden="true">
-                    /
-                  </span>
-                  <ExternalLink href={project.demo}>live demo</ExternalLink>
-                </>
+              {project.github ? (
+                <ExternalLink href={project.github}>github</ExternalLink>
+              ) : null}
+              {project.website ? (
+                <ExternalLink href={project.website}>website</ExternalLink>
               ) : null}
             </p>
           </li>

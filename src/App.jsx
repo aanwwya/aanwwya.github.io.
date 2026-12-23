@@ -1,24 +1,28 @@
-import SocialIcons from "./components/SocialIcons";
+import ThemeToggle from "./components/ThemeToggle";
+import SiteMenu from "./components/SiteMenu";
 import Hero from "./components/Hero";
 import WhyIBuild from "./components/WhyIBuild";
 import Projects from "./components/Projects";
-import Experiments from "./components/Experiments";
-import AimingFor from "./components/AimingFor";
-import RabbitHole from "./components/RabbitHole";
+import Tools from "./components/Tools";
+import AcrossMyRepos from "./components/AcrossMyRepos";
+import TabsINeverClose from "./components/TabsINeverClose";
 import GetInTouch from "./components/GetInTouch";
 
 export default function App() {
   return (
     <div className="frame">
       <div className="page">
-        <SocialIcons />
+        <div className="top-bar">
+          <ThemeToggle />
+          <SiteMenu />
+        </div>
         <Hero />
         <main>
           <WhyIBuild />
           <Projects />
-          <Experiments />
-          <AimingFor />
-          <RabbitHole />
+          <Tools />
+          <AcrossMyRepos />
+          <TabsINeverClose />
           <GetInTouch />
         </main>
       </div>
