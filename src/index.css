@@ -184,7 +184,8 @@ a:focus-visible {
 /* Hero */
 
 .hero {
-  margin-bottom: 4.75rem;
+  margin-bottom: 6.25rem;
+  padding: 0.5rem 0 1.25rem;
   animation: fade-in 0.7s ease both;
 }
 
@@ -198,7 +199,9 @@ a:focus-visible {
 .tagline {
   color: var(--muted);
   font-size: 1.08rem;
-  margin-bottom: 1.25rem;
+  line-height: 1.65;
+  max-width: 36rem;
+  margin: 0 auto 0;
 }
 
 /* Sections */
@@ -373,7 +376,7 @@ a:focus-visible {
   }
 
   .hero {
-    margin-bottom: 3.5rem;
+    margin-bottom: 4.75rem;
   }
 
   .section {

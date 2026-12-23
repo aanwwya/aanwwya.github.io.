@@ -5,13 +5,10 @@
 // ============================================================
 
 export const profile = {
-  title: "Projects, Code & Experiments",
-  tagline: "a medical student learning to code",
-  paragraphs: [
-    "i'm ananya, a physiotherapy student building websites & web applications, exploring software, machine learning and ai.",
-    "i didn't take the conventional route into tech, so i'm building my way in.",
-    "at the moment, my goal is simple: to keep learning, build meaningful projects, and explore different fields to develop a strong and a versatile skillset.",
-  ],
+  title: "i care about the craft behind every build.",
+  tagline:
+    "hi, i'm ananya! i alchemize code while being relentless about the details.",
+  paragraphs: [],
   links: {
     github: "https://github.com/aanwwya",
     linkedin: "https://www.linkedin.com/in/ananya-narayanan-47aa34323/",
